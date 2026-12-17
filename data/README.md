@@ -1,0 +1,2 @@
+# Data acquisition
+Use the original course CSV `ramen-ratings.csv` (uploaded copy named `ramen-ratings (1).csv`). Place it here as `ramen-ratings.csv`. Expected raw shape: 2,577 rows × 5 columns. The dataset resembles the widely circulated Ramen Ratings collection, but the exact source and redistribution license are unverified. No raw records are distributed. Do not substitute a different version without documenting differences.

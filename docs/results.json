@@ -1,0 +1,53 @@
+{
+  "audit": {
+    "rows": 2577,
+    "missing": {
+      "Brand": 0,
+      "Variety": 0,
+      "Style": 2,
+      "Country": 0,
+      "Stars": 0
+    },
+    "duplicates": 5
+  },
+  "brands": 355,
+  "countries": 38,
+  "mean": 3.6546759798214974,
+  "median": 3.75,
+  "deduplicated_mean": 3.652935458786936,
+  "minimum": 20,
+  "tests": {
+    "Brand": {
+      "H": 174.76694546524573,
+      "p": 9.045791777488691e-26,
+      "groups": 23,
+      "n": 1291,
+      "epsilon_squared": 0.12047866361612439
+    },
+    "Country": {
+      "H": 314.5027004963949,
+      "p": 1.1348815129899967e-56,
+      "groups": 18,
+      "n": 2463,
+      "epsilon_squared": 0.12167799611304495
+    },
+    "Style": {
+      "H": 18.725855142650406,
+      "p": 0.0003115023977099646,
+      "groups": 4,
+      "n": 2567,
+      "epsilon_squared": 0.006135721866036054
+    }
+  },
+  "top_brand": "MyKuali",
+  "top_brand_mean": 4.947916666666667,
+  "top_country": "Malaysia",
+  "top_country_mean": 4.154193548387097,
+  "distinct_brand_variety": 2516,
+  "model": {
+    "r_squared": 0.17380296832395703,
+    "adjusted_r_squared": 0.15911357028941653,
+    "design_rank": 46,
+    "columns": 46
+  }
+}

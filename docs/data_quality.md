@@ -1,0 +1,2 @@
+# Data quality
+Raw dataset: 2,577 rows, two missing styles, five subsequent exact duplicate rows, no missing ratings, and no out-of-range ratings. No unique review ID exists; duplicates are retained in primary analysis. Mean changes from 3.654676 to 3.652935 when flagged duplicates are excluded. Country and variety labels are not externally validated. The original notebook overwrote its working dataframe during country filtering and generated artificial years; the revised pipeline uses independent subsets and omits dates. Source authenticity and license remain unverified.
